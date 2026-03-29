@@ -19,8 +19,8 @@
     "@upstash/redis": "^1.20.3",
     "anilist-node": "^1.13.2",
     "chatgpt-plugin": "workspace:../../packages/chatgpt-plugin",
-    "nanoid": "^4.0.2",
-    "zod": "^3.21.4"
+    "nanoid": "^5.0.9",
+    "zod": "^3.22.3"
   },
   "aiPlugin": {
     "name": "Anime Adventure",
